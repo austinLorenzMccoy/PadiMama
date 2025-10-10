@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { ChevronDown, Mic } from "lucide-react"
+import { ChevronDown, Mic, Shield, CheckCircle, Lock } from "lucide-react"
 import Image from "next/image"
 import { useLanguage } from "@/contexts/language-context"
 
@@ -28,6 +28,13 @@ export default function Header({ onMicClick }: { onMicClick?: () => void }) {
       </div>
 
       <div className="flex items-center gap-3">
+        {/* Security Status Indicator */}
+        <div className="hidden sm:flex items-center gap-2 bg-green-50 px-3 py-1.5 rounded-full border border-green-200">
+          <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+          <span className="text-xs font-medium text-green-700">Protected</span>
+          <Shield className="w-3 h-3 text-green-600" />
+        </div>
+
         <div className="relative">
           <select
             value={language}
@@ -57,11 +64,16 @@ export default function Header({ onMicClick }: { onMicClick?: () => void }) {
 
         <div className="flex items-center gap-2">
           <span className="text-sm font-medium hidden sm:inline">₦12,450</span>
-          <div
-            className="w-8 h-8 rounded-full flex items-center justify-center text-white text-sm font-semibold"
-            style={{ background: "var(--padi-primary)" }}
-          >
-            AB
+          <div className="relative">
+            <div
+              className="w-8 h-8 rounded-full flex items-center justify-center text-white text-sm font-semibold"
+              style={{ background: "var(--padi-primary)" }}
+            >
+              AB
+            </div>
+            <div className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-green-500 border-2 border-white flex items-center justify-center">
+              <CheckCircle className="w-1.5 h-1.5 text-white" />
+            </div>
           </div>
         </div>
       </div>
