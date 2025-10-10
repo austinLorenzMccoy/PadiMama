@@ -8,6 +8,7 @@ const nextConfig = {
   },
   images: {
     unoptimized: true,
+    domains: ['kogireports.com', 'images.unsplash.com', 'via.placeholder.com'],
   },
 }
 
