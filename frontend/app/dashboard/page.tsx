@@ -23,7 +23,7 @@ export default function Dashboard() {
           <div className="mb-8 rounded-2xl overflow-hidden shadow-lg relative">
             <div className="relative w-full h-64 md:h-80">
               <Image
-                src="/placeholder.jpg"
+                src="/placeholder-user.jpg"
                 alt="PadiMama Dashboard"
                 fill
                 className="object-cover"
